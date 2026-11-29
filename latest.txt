@@ -7,8 +7,8 @@ date: 2026-11-29
 file: Tacheo-1.6.123-Windows.zip
 id: github
 url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.123/Tacheo-1.6.123-Windows.zip
-size: 19369222
-md5: 66c344d0373908f099465245b144e5e9
+size: 19302100
+md5: 150d7f780e2d5941990703d943114ba1
 tacheo: 1.16.73
 sap6: 1.17.26
 cave: 1.17.26
