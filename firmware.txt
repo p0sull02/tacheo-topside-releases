@@ -1,6 +1,6 @@
 # Tacheo firmware - the list Topside 1.6.108 and newer read (Windows, Mac and the Microsoft Store copy), and the phone app.
 # Topside downloads a package when it is newer than every one it has for that build, checks size and md5, and keeps it in
-# "Firmware downloads". To release new firmware: put <file> and <file>.txt (notes; first line "released yyyy-mm-dd ...") in
+# "Firmware downloads". To release new firmware: put <file> in
 # firmware/, then replace that build's block here (one block per build, a blank line between). Only addresses in this
 # repository are accepted. Keep this file's name and the key: value lines as they are.
 
@@ -8,22 +8,18 @@ file: Tacheo_v1.17.26_cave.zip
 size: 644511
 md5: 1a83b3699545299b0286491024d0bcb6
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_cave.zip
-notes: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_cave.zip.txt
 
 file: Tacheo_v1.17.26_cavec.zip
 size: 630731
 md5: 33cfe8eb4f07e5e18f595b77fc7380ff
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_cavec.zip
-notes: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_cavec.zip.txt
 
 file: Tacheo_v1.17.26_sap5xc.zip
 size: 781275
 md5: 3f946bf1a3cf602547d45c1aa0db091d
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_sap5xc.zip
-notes: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_sap5xc.zip.txt
 
 file: Tacheo_v1.17.26_sap6.zip
 size: 552315
 md5: 4605a90777feb96c6a3c2dff314c38cd
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_sap6.zip
-notes: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.26_sap6.zip.txt
