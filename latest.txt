@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.120
-date: 2026-11-28
-file: Tacheo-1.6.120-Windows.zip
+version: 1.6.123
+date: 2026-11-29
+file: Tacheo-1.6.123-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.120/Tacheo-1.6.120-Windows.zip
-size: 17649154
-md5: fc8a85e220e3507c1c69292c86b68718
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.123/Tacheo-1.6.123-Windows.zip
+size: 19369222
+md5: 66c344d0373908f099465245b144e5e9
 tacheo: 1.16.73
 sap6: 1.17.26
 cave: 1.17.26
@@ -16,6 +16,7 @@ cavec: 1.17.26
 sap5xc: 1.17.26
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.123: Drafting for everyone - press D on the welcome screen for Tacheo's map drafting program (pen, brushes, fills and symbols, layers, artboard and PDF export, legend and title, cross sections, Measure in inches on paper). Line ends join by themselves (overshoots cut back, gaps closed), fills snap to the lines beside them (Shift+S). Drafting takes the newest drafting page from the internet each time it opens, so its fixes arrive without a new Tacheo. When GitHub doesn't answer, the update check uses the Google Drive copy. CartoTable > Phone sends every cave and the latest drafted maps to the phone. Unit firmware in this release: 1.17.26 (the rollback).
 - [Tacheo] 1.17.26 (every Tacheo 1, SAP5 colour, SAP6): a rollback - the last stable firmware (colour Tacheo 1: 1.17.21; OLED Tacheo 1 and SAP5 colour: 1.17.14; SAP6: 1.17.13) numbered 1.17.26 so units on 1.17.23 / 1.17.24 are offered it. Update over USB with Tacheo.
 - [Tacheo] Firmware rolled back (29 Nov 2026): 1.17.23 and 1.17.24 are withdrawn after a unit froze and then hung at start-up on 1.17.24. The channel is back to colour Tacheo 1 1.17.21, OLED Tacheo 1 and SAP5 colour 1.17.14, SAP6 1.17.13. A unit already on 1.17.24 can be put back with Updates > TD > Version history.
 - [Tacheo] 1.17.24 (every Tacheo 1, SAP5 colour, SAP6): long range holds on - at the edge of range the link waits 20 s for the other unit before it gives up, ordinary drops no longer switch long range off for the day, READY shows LR while the link is really on long range, and CrossTalk keeps a unit on at least 30 min without a press. Also 1.17.23's fix: Pair now finds other units and instruments again on the one-button units. Update over USB with Tacheo.
