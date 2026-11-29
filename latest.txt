@@ -10,12 +10,13 @@ url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.
 size: 17649154
 md5: fc8a85e220e3507c1c69292c86b68718
 tacheo: 1.16.73
-sap6: 1.17.13
-cave: 1.17.14
-cavec: 1.17.21
-sap5xc: 1.17.14
+sap6: 1.17.26
+cave: 1.17.26
+cavec: 1.17.26
+sap5xc: 1.17.26
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.26 (every Tacheo 1, SAP5 colour, SAP6): a rollback - the last stable firmware (colour Tacheo 1: 1.17.21; OLED Tacheo 1 and SAP5 colour: 1.17.14; SAP6: 1.17.13) numbered 1.17.26 so units on 1.17.23 / 1.17.24 are offered it. Update over USB with Tacheo.
 - [Tacheo] Firmware rolled back (29 Nov 2026): 1.17.23 and 1.17.24 are withdrawn after a unit froze and then hung at start-up on 1.17.24. The channel is back to colour Tacheo 1 1.17.21, OLED Tacheo 1 and SAP5 colour 1.17.14, SAP6 1.17.13. A unit already on 1.17.24 can be put back with Updates > TD > Version history.
 - [Tacheo] 1.17.24 (every Tacheo 1, SAP5 colour, SAP6): long range holds on - at the edge of range the link waits 20 s for the other unit before it gives up, ordinary drops no longer switch long range off for the day, READY shows LR while the link is really on long range, and CrossTalk keeps a unit on at least 30 min without a press. Also 1.17.23's fix: Pair now finds other units and instruments again on the one-button units. Update over USB with Tacheo.
 - [Tacheo] 1.17.23 (colour Tacheo 1, SAP5 colour, SAP6): Pair now finds other units and instruments again on the one-button units - the long press that picks it was ending the search before it started ("Nothing found"); Device > Noise test the same. The SAP6 also gets everything since 1.17.13 (Paul's field-test fixes, side leads from the phone, READY names the linked phone). Update over USB with Tacheo.
