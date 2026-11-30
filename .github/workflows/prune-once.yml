@@ -1,0 +1,30 @@
+name: prune-once
+# One-off 29 Nov 2026: remove the un-obfuscated Windows release zips from every
+# release except v1.6.124, so the only downloadable desktop build is the obfuscated one.
+on:
+  push:
+    branches: ['prune-*']
+permissions:
+  contents: write
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          for t in $(gh release list -R "$REPO" -L 200 --json tagName --jq '.[].tagName'); do
+            [ "$t" = "v1.6.124" ] && { echo "keep $t"; continue; }
+            for a in $(gh release view "$t" -R "$REPO" --json assets --jq '.assets[].name'); do
+              case "$a" in
+                *.zip) echo "deleting $t / $a"; gh release delete-asset "$t" "$a" -R "$REPO" -y || true ;;
+              esac
+            done
+          done
+          echo "--- remaining assets per release ---"
+          for t in $(gh release list -R "$REPO" -L 200 --json tagName --jq '.[].tagName'); do
+            echo "$t: $(gh release view "$t" -R "$REPO" --json assets --jq '[.assets[].name]|join(", ")')"
+          done
+      - if: always()
+        run: git push origin --delete "$GITHUB_REF_NAME" || true
