@@ -4,22 +4,22 @@
 # firmware/, then replace that build's block here (one block per build, a blank line between). Only addresses in this
 # repository are accepted. Keep this file's name and the key: value lines as they are.
 
-file: Tacheo_v1.17.29_cave.zip
-size: 510357
-md5: 1e15673f33db938af66277eda6f0d785
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.29_cave.zip
+file: Tacheo_v1.17.30_cave.zip
+size: 510839
+md5: 483b3f929e076994929b6bfe8188fc13
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.30_cave.zip
 
-file: Tacheo_v1.17.29_cavec.zip
-size: 635083
-md5: 328d408e31a46328ebc3b8842c9e39fa
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.29_cavec.zip
+file: Tacheo_v1.17.30_cavec.zip
+size: 635563
+md5: d58725232c3f98c3701fc49f8db5a99a
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.30_cavec.zip
 
-file: Tacheo_v1.17.29_sap5xc.zip
-size: 631883
-md5: 22fe9ef4030e302df0f8bc568d341cbe
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.29_sap5xc.zip
+file: Tacheo_v1.17.30_sap5xc.zip
+size: 632355
+md5: 70d678c57ac3bb915b9e4a28e4f27cb3
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.30_sap5xc.zip
 
-file: Tacheo_v1.17.29_sap6.zip
-size: 462275
-md5: 65cf1009a53efc6a5595a93036be294f
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.29_sap6.zip
+file: Tacheo_v1.17.30_sap6.zip
+size: 462751
+md5: d07172c9250e50bc4c318f0e1a9c55d2
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.30_sap6.zip

@@ -10,12 +10,13 @@ url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.
 size: 20369915
 md5: de7f850890d8528de787bd2258475bbf
 tacheo: 1.16.73
-sap6: 1.17.29
-cave: 1.17.29
-cavec: 1.17.29
-sap5xc: 1.17.29
+sap6: 1.17.30
+cave: 1.17.30
+cavec: 1.17.30
+sap5xc: 1.17.30
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.30 for cave, cavec, sap5xc and sap6: when All sensors finds the laser aim is off, it offers to find the aim from the same holds (one calibration brings a unit back); Laser aim says COMPASS OUT OF DATE instead of fitting on an old compass correction. Test firmware.
 - [Topside] 1.6.131: Unit firmware 1.17.29 for every Tacheo: calibration on the colour T1 no longer fails with "out of memory", USB connects again after standby, SAP6 cross sections by hand, long-range CrossTalk re-links without walking back. Test firmware - report anything odd.
 - [Tacheo] 1.17.29 for cave, cavec, sap5xc and sap6 (test firmware, not yet run on many units).
 - [Topside] 1.6.130: Fixes Big Bat freezing (Not Responding) when it opens with a drafted map; a "Still working" window whenever Tacheo is busy; and the new Check & fix board after a compile.
