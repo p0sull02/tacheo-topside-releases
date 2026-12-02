@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.129
-date: 2026-12-01
-file: Tacheo-1.6.129-Windows.zip
+version: 1.6.130
+date: 2026-12-02
+file: Tacheo-1.6.130-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.129/Tacheo-1.6.129-Windows.zip
-size: 20595017
-md5: b131594d1037e6ce3c20dafc0a8fdfc6
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.130/Tacheo-1.6.130-Windows.zip
+size: 20608629
+md5: a4e993c81828253d3b0467d7a6f8667a
 tacheo: 1.16.73
 sap6: 1.17.26
 cave: 1.17.26
@@ -16,6 +16,7 @@ cavec: 1.17.26
 sap5xc: 1.17.26
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.130: Fixes Big Bat freezing (Not Responding) when it opens with a drafted map; a "Still working" window whenever Tacheo is busy; and the new Check & fix board after a compile.
 - [Topside] 1.6.129: CartoTable can float a traverse in the adjustment, as Walls does: a bad loop's miss stays in that traverse instead of bending the good surveys around it.
 - [Topside] 1.6.128: CartoTable no longer freezes opening a big cave that has a drafted map (Big Bat); Drafting's green Lineplot button highlights the line plot and shows a station's data - the raw readings and LRUDs, the trip's book page with that station on it, and the photos filed there.
 - [Topside] 1.6.127: Drafting opens an Illustrator map where you left off - its layers and sub-layers, groups (V the whole group, A one path), clipping, pictures, swatches and true-size text; Open a map finds its cave in CartoTable and lines up on it, or builds the line plot from the map's stations; layers drag to reorder; Drafting no longer stays on an old copy of itself on a slow connection.
