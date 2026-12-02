@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.125
-date: 2026-11-30
-file: Tacheo-1.6.125-Windows.zip
+version: 1.6.126
+date: 2026-12-01
+file: Tacheo-1.6.126-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.125/Tacheo-1.6.125-Windows.zip
-size: 21572114
-md5: e23049017fb6272b5740c3f2c1b1d666
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.126/Tacheo-1.6.126-Windows.zip
+size: 20627395
+md5: 865d2673b1cd0e68902d10e404f04f94
 tacheo: 1.16.73
 sap6: 1.17.26
 cave: 1.17.26
@@ -16,6 +16,7 @@ cavec: 1.17.26
 sap5xc: 1.17.26
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.126: Cross sections from units and the phone go into their cave by themselves; CartoTable Survey data shows each station's section after L R U D, then the note (a dashed "auto" one where none was taken); Drafting places the measured sections and File > Import lines a drafted .ai/PDF/SVG sheet up on the survey with your swatches; turning Dark plot off no longer crashes CartoTable; shared field-book pages; Read the book pages with Claude; Map and GIS says when it last ran. Unit firmware unchanged (1.17.26).
 - [Topside] 1.6.125: CartoTable saves <cave>.ctsurvey with the cave on every compile (Drafting opens it) and puts Do everything's summary PDF in Documents\CartoTable\<cave>\results; Do everything says which trips got book pages; Drafting opens the whole cave from CartoTable with splays and LRUDs; MapViewer GIS terrain underlay and line up any version of a sheet; Apply all saves; cleaner Compile result; help answers press the control again. Unit firmware unchanged (1.17.26).
 - [Topside] 1.6.124: Caver news on the welcome screen; MapViewer opens and lines up your cave maps (PDF/Illustrator) under the survey, newest that opens first, with a sharp viewer; the map drafting program is now the Drafting Studio; pattern swatches (Dirt, sand, gravel) and gradient fills draw correctly; large caves no longer freeze the map viewer.
 - [Topside] 1.6.123: Drafting for everyone - press D on the welcome screen for Tacheo's map drafting program (pen, brushes, fills and symbols, layers, artboard and PDF export, legend and title, cross sections, Measure in inches on paper). Line ends join by themselves (overshoots cut back, gaps closed), fills snap to the lines beside them (Shift+S). Drafting takes the newest drafting page from the internet each time it opens, so its fixes arrive without a new Tacheo. When GitHub doesn't answer, the update check uses the Google Drive copy. CartoTable > Phone sends every cave and the latest drafted maps to the phone. Unit firmware in this release: 1.17.26 (the rollback).
