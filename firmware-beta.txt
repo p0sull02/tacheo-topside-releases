@@ -1,0 +1,4 @@
+# Tacheo firmware BETA builds - read only by Topside 1.6.132+ with Beta testing turned on (Updates and Upgrades > Tacheo >
+# Beta testing..., the beta password). Not yet tried on hardware. Same blocks as firmware.txt (file / size / md5 / url, a blank
+# line between); put the package in firmware/. A beta package is offered only when it is newer than everything that computer has
+# for that build. Remove a block once the build is released (moved to firmware.txt) or dropped.
