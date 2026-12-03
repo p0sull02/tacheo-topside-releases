@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.133
+version: 1.6.134
 date: 2026-12-02
-file: Tacheo-1.6.133-Windows.zip
+file: Tacheo-1.6.134-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.133/Tacheo-1.6.133-Windows.zip
-size: 20378274
-md5: 07e32fa72789d87462f69387b5c5e0df
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.134/Tacheo-1.6.134-Windows.zip
+size: 20386444
+md5: 886774d3f645ace95bd5956993d8ce88
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.31
@@ -16,6 +16,7 @@ cavec: 1.17.31
 sap5xc: 1.17.31
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.134: Data clinic: pick any loop or traverse (list or click) to see its stats and float it there; Check the books finds the book scans itself and pairs each with the right survey.
 - [Topside] 1.6.133: SAP6 firmware inside Tacheo is now 1.17.33 (1.6.131 carried 1.17.29, which left a SAP6 that would not start); CartoTable no longer draws drafted maps (MapViewer only) and shows quadrant outlines only when ticked.
 - [Tacheo] SAP6 1.17.33: the SAP6 back on current firmware, tested on a SAP6 - the hardware watchdog (1.17.25-1.17.31, which left a SAP6 that would not start) is off on the SAP6; brings the calibration, CrossTalk pairing and crash fixes.
 - [Tacheo] SAP6 1.17.32 = the SAP6's working firmware (1.17.26) again, numbered above 1.17.29-1.17.31, which left a SAP6 that would not start or show on USB. A SAP6 offered 1.17.29, 1.17.30 or 1.17.31: don't install it.
