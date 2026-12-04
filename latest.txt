@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.139
+version: 1.6.140
 date: 2026-12-03
-file: Tacheo-1.6.139-Windows.zip
+file: Tacheo-1.6.140-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.139/Tacheo-1.6.139-Windows.zip
-size: 20833065
-md5: d2ac32c8f643b3a3a48cb019f32006fe
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.140/Tacheo-1.6.140-Windows.zip
+size: 20834699
+md5: c9e5d8e48a8f5fd813012b462c6f483e
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.33
@@ -17,6 +17,7 @@ cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.140: Fixes the "Still working" box that stayed up over every window; floats offer to be saved; float buttons beside each traverse on a loop page; the book check no longer takes an empty row for a shot's row.
 - [Topside] 1.6.139: CartoTable: Look for new scans after a trip, quick-pick drop-downs in trip reports, cross sections beside the survey file, the right book row beside each line, a tidier top bar.
 - [Topside] 1.6.138: Data clinic floats always listed and highlighted on the plan (with where the survey sits unfloated), float horizontal / vertical / both, a profile view, colour-coded loop grades; feet everywhere; survey file shows the team on one line, gaps between survey lines and backsight columns.
 - [Topside] 1.6.137: carries unit firmware 1.17.33 for every Tacheo build (TD-1 both screens, TD-2, SAP5 colour; SAP6 already had it).
