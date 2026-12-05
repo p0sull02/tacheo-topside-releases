@@ -12,11 +12,12 @@ md5: c9e5d8e48a8f5fd813012b462c6f483e
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.33
-cavec: 1.17.33
+cavec: 1.17.35
 cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.35 (colour TD-1): the battery % no longer drops when you switch on and creeps back at rest - the unit learns how far its battery dips under load and allows for it; Turn off keeps Recall's last shots; long range no longer switches itself off after range drops; the station page shows the button hints; a flash write can no longer freeze the unit.
 - [Topside] 1.6.140: Fixes the "Still working" box that stayed up over every window; floats offer to be saved; float buttons beside each traverse on a loop page; the book check no longer takes an empty row for a shot's row.
 - [Topside] 1.6.139: CartoTable: Look for new scans after a trip, quick-pick drop-downs in trip reports, cross sections beside the survey file, the right book row beside each line, a tidier top bar.
 - [Topside] 1.6.138: Data clinic floats always listed and highlighted on the plan (with where the survey sits unfloated), float horizontal / vertical / both, a profile view, colour-coded loop grades; feet everywhere; survey file shows the team on one line, gaps between survey lines and backsight columns.

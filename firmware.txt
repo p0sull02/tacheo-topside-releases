@@ -9,10 +9,10 @@ size: 511159
 md5: dfdeb1b267c90a02d2021ff8b10ab53c
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.33_cave.zip
 
-file: Tacheo_v1.17.33_cavec.zip
-size: 635882
-md5: be59f4075ef1b4cd5390c026f6c48673
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.33_cavec.zip
+file: Tacheo_v1.17.35_cavec.zip
+size: 637210
+md5: c066ab7ad7813627c6c619bad2fb2c90
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.35_cavec.zip
 
 file: Tacheo_v1.17.33_cave2.zip
 size: 602627
