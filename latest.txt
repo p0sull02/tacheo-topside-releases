@@ -11,12 +11,13 @@ size: 20893308
 md5: 764f7b4670e7d577d58066fe9adddcaa
 tacheo: 1.16.73
 sap6: 1.17.33
-cave: 1.17.33
+cave: 1.17.35
 cavec: 1.17.35
 cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.35 (OLED TD-1): long range no longer switches itself off after range drops (fixes CrossTalk dropping out with Long range on when paired with a colour TD-1), and normal-range links ride through short fades; Turn off keeps Recall's last shots; the station page shows the button hints; a flash write can no longer freeze the unit; the battery % allows for the dip under load.
 - [Topside] 1.6.148: Drafting Studio: open a .ctproj or a CartoTable quadrant, Cancel works, a traced map sheet opens with only its part of the cave; map pictures leave out hidden layers.
 - [Topside] 1.6.147: The phone page inside Tacheo and the offline Drafting page: a backsight about 180 degrees from its leg no longer cancels the leg (it is turned round; 90-150 degrees apart uses the leg alone) - the same fix as 1.6.146 in CartoTable.
 - [Topside] 1.6.146: CartoTable: right-click a leg, station or trip for "See this entry in the survey file", Edit this trip (opens the entry form at that line) and more; Edit this trip; a backsight booked the other way round no longer turns the leg 90 degrees; book checks read phone photos; screenshots in Report a problem.

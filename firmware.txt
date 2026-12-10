@@ -4,10 +4,10 @@
 # firmware/, then replace that build's block here (one block per build, a blank line between). Only addresses in this
 # repository are accepted. Keep this file's name and the key: value lines as they are.
 
-file: Tacheo_v1.17.33_cave.zip
-size: 511159
-md5: dfdeb1b267c90a02d2021ff8b10ab53c
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.33_cave.zip
+file: Tacheo_v1.17.35_cave.zip
+size: 512439
+md5: 0d4d7649cc6512b97b1b3b76022127d2
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.35_cave.zip
 
 file: Tacheo_v1.17.35_cavec.zip
 size: 637210
