@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.147
-date: 2026-12-08
-file: Tacheo-1.6.147-Windows.zip
+version: 1.6.148
+date: 2026-12-10
+file: Tacheo-1.6.148-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.147/Tacheo-1.6.147-Windows.zip
-size: 20874345
-md5: 0810f9d9091b7928ad576913ec14f08b
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.148/Tacheo-1.6.148-Windows.zip
+size: 20893308
+md5: 764f7b4670e7d577d58066fe9adddcaa
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.33
@@ -17,6 +17,7 @@ cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.148: Drafting Studio: open a .ctproj or a CartoTable quadrant, Cancel works, a traced map sheet opens with only its part of the cave; map pictures leave out hidden layers.
 - [Topside] 1.6.147: The phone page inside Tacheo and the offline Drafting page: a backsight about 180 degrees from its leg no longer cancels the leg (it is turned round; 90-150 degrees apart uses the leg alone) - the same fix as 1.6.146 in CartoTable.
 - [Topside] 1.6.146: CartoTable: right-click a leg, station or trip for "See this entry in the survey file", Edit this trip (opens the entry form at that line) and more; Edit this trip; a backsight booked the other way round no longer turns the leg 90 degrees; book checks read phone photos; screenshots in Report a problem.
 - [Tacheo] 1.17.35 (colour TD-1): the battery % no longer drops when you switch on and creeps back at rest - the unit learns how far its battery dips under load and allows for it; Turn off keeps Recall's last shots; long range no longer switches itself off after range drops; the station page shows the button hints; a flash write can no longer freeze the unit.
