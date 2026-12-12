@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.153
+version: 1.6.154
 date: 2026-12-12
-file: Tacheo-1.6.153-Windows.zip
+file: Tacheo-1.6.154-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.153/Tacheo-1.6.153-Windows.zip
-size: 20756077
-md5: aaa90cc6abb681cd7f4a2195c48f8730
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.154/Tacheo-1.6.154-Windows.zip
+size: 20756224
+md5: f552c753ae4de46be881e007842706c9
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.35
@@ -17,6 +17,7 @@ cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.154: Hotfix: CartoTable opens from Topside again on Windows (1.6.153 said "Couldn't start CartoTable: Invoke or BeginInvoke cannot be called...").
 - [Topside] 1.6.153: CartoTable: Needs attention is one list you open and fold; Back/Forward return to the finding; the plan map docks at the top right; trip editor, Do everything and other tools open inside the window; quadrant tools show what they made; right panel sections fold and close.
 - [Topside] 1.6.152: CartoTable: the left bar really lists each program's sections on Windows; a picked shot no longer follows you to another program; Field books has its own title.
 - [Topside] 1.6.151: CartoTable layout fix: the left bar lists every program's sections again, the Data clinic fills the page, Compile and Hide panel no longer cut off, Share > Phone no longer opens a folder picker by itself.
