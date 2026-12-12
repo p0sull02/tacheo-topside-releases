@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.151
+version: 1.6.152
 date: 2026-12-12
-file: Tacheo-1.6.151-Windows.zip
+file: Tacheo-1.6.152-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.151/Tacheo-1.6.151-Windows.zip
-size: 20744198
-md5: ea91e774a0dc5ad2724a72140b4ef868
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.152/Tacheo-1.6.152-Windows.zip
+size: 20744954
+md5: a5f908cfe4ec77a78443880f07307758
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.35
@@ -17,6 +17,7 @@ cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.152: CartoTable: the left bar really lists each program's sections on Windows; a picked shot no longer follows you to another program; Field books has its own title.
 - [Topside] 1.6.151: CartoTable layout fix: the left bar lists every program's sections again, the Data clinic fills the page, Compile and Hide panel no longer cut off, Share > Phone no longer opens a folder picker by itself.
 - [Topside] 1.6.150: CartoTable redesign: one window, a few tiles, each a program with its sections on the left; the Data clinic puts the data first.
 - [Topside] 1.6.149: Data clinic: declination from the magnetic model or typed in (clinic, Apply all, Do everything); TopoDroid splays and repeat legs read right; edit data from the clinic and Statistics; Field books crash fixed.
