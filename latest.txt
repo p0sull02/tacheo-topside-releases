@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.149
+version: 1.6.150
 date: 2026-12-12
-file: Tacheo-1.6.149-Windows.zip
+file: Tacheo-1.6.150-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.149/Tacheo-1.6.149-Windows.zip
-size: 20734832
-md5: 0b56ad7f206dbd5fc26ee2e68226c42c
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.150/Tacheo-1.6.150-Windows.zip
+size: 20736447
+md5: b7f985133c1010e5534a8a49ef016d21
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.35
@@ -17,6 +17,7 @@ cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.150: CartoTable redesign: one window, a few tiles, each a program with its sections on the left; the Data clinic puts the data first.
 - [Topside] 1.6.149: Data clinic: declination from the magnetic model or typed in (clinic, Apply all, Do everything); TopoDroid splays and repeat legs read right; edit data from the clinic and Statistics; Field books crash fixed.
 - [Tacheo] 1.17.35 (OLED TD-1): long range no longer switches itself off after range drops (fixes CrossTalk dropping out with Long range on when paired with a colour TD-1), and normal-range links ride through short fades; Turn off keeps Recall's last shots; the station page shows the button hints; a flash write can no longer freeze the unit; the battery % allows for the dip under load.
 - [Topside] 1.6.148: Drafting Studio: open a .ctproj or a CartoTable quadrant, Cancel works, a traced map sheet opens with only its part of the cave; map pictures leave out hidden layers.
