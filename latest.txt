@@ -11,12 +11,14 @@ size: 20855235
 md5: 8710888025151ee018556a5cbbcd037e
 tacheo: 1.16.73
 sap6: 1.17.33
-cave: 1.17.35
-cavec: 1.17.35
+cave: 1.17.37
+cavec: 1.17.37
 cave2: 1.17.33
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.37 (colour TD-1): CrossTalk holds at range - the unit that starts the link now sends at full power (it sent at its lowest, so links dropped at about 20 ft); the laser powers off after a minute unused (data screen, menus, tools), as on the OLED TD-1, and a tap during its restart is kept; the phone app can read the unit report over Bluetooth; CrossTalk re-dials at once after a link lost at range; Rigging works shooting up a pitch and with a shaky hand; a quick tap is no longer read as two.
+- [Tacheo] 1.17.37 (OLED TD-1): CrossTalk holds at range - the unit that starts the link now sends at full power (it sent at its lowest, so links dropped at about 20 ft); the phone app can read the unit report over Bluetooth; CrossTalk re-dials at once after a link lost at range; Rigging works shooting up a pitch and with a shaky hand.
 - [Topside] 1.6.156: Ask Claude in CartoTable and the Drafting Studio (connect your own Claude, or an API key); Drafting: rubber-sheet to lineplot, labels at map scale, Measure, Save and crash recovery; better cross sections; Build a unit for TD-2.
 - [Topside] 1.6.155: CartoTable checks and fixes Compass caves: Reckon on .mak/.dat, Data clinic fixes edit .dat files with a note on each changed shot, better survey prefix suggestions; Drafting Studio fixes from the Molly Hole test.
 - [Topside] 1.6.154: Hotfix: CartoTable opens from Topside again on Windows (1.6.153 said "Couldn't start CartoTable: Invoke or BeginInvoke cannot be called...").
