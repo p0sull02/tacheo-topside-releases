@@ -11,12 +11,13 @@ size: 20943104
 md5: d0cdcf8eefbbd94db8bc7c87eecaa9a4
 tacheo: 1.16.73
 sap6: 1.17.33
-cave: 1.17.37
-cavec: 1.17.37
-cave2: 1.17.33
+cave: 1.17.39
+cavec: 1.17.39
+cave2: 1.17.39
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.39 (TD-1 and TD-2): CrossTalk keeps your own shot on screen with the FS/BS result - the pair page shows your horizontal distance, and the unit that shot first and went back to READY shows its shot again when the other unit's shot comes in. The TD-2 also gets everything since 1.17.33 (CrossTalk range, re-dial at range, Rigging up or shaky, the phone report).
 - [Topside] 1.6.157: The program is called Topside again; CartoTable gets one Trips page, a Data clinic home with the closure score, designed PDF/Word reports and a cleaner 3-D cave; Drafting gets a layer tree and map-unit sizing; Install update fixes renamed copies.
 - [Tacheo] 1.17.37 (colour TD-1): CrossTalk holds at range - the unit that starts the link now sends at full power (it sent at its lowest, so links dropped at about 20 ft); the laser powers off after a minute unused (data screen, menus, tools), as on the OLED TD-1, and a tap during its restart is kept; the phone app can read the unit report over Bluetooth; CrossTalk re-dials at once after a link lost at range; Rigging works shooting up a pitch and with a shaky hand; a quick tap is no longer read as two.
 - [Tacheo] 1.17.37 (OLED TD-1): CrossTalk holds at range - the unit that starts the link now sends at full power (it sent at its lowest, so links dropped at about 20 ft); the phone app can read the unit report over Bluetooth; CrossTalk re-dials at once after a link lost at range; Rigging works shooting up a pitch and with a shaky hand.
