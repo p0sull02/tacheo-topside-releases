@@ -13,10 +13,11 @@ tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.39
 cavec: 1.17.39
-cave2: 1.17.39
+cave2: 1.17.52
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.52 (TD-2): fixes the compass direction. After updating, calibrate before surveying (Menu > Calibrate > Normal > All sensors, USB unplugged); a TD-2 calibrated before 1.17.45 should be calibrated again. Also since 1.17.39: support for the newer laser module, quieter reads while measuring, a light on the MENU button, the installed batteries listed under About, holiday greetings.
 - [Topside] 1.6.160: Auto-built map sheets, a Station Picker for scanned sketches, a guided survey-to-map walkthrough, a book check that says what it missed, and stylus profiles.
 - [Topside] 1.6.159: Build a unit lists each cell one at a time, the survey health report says what was changed in the data, TD firmware can be rolled back, and a starting-up unit isn't called frozen.
 - [Topside] 1.6.158: Drafting Studio: Illustrator functions and pickable sketch images; Build a unit records the battery and Topside keeps each unit's check history; CartoTable busy box and loop lists fixed.
