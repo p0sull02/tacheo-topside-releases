@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.159
-date: 2026-12-21
-file: Tacheo-1.6.159-Windows.zip
+version: 1.6.160
+date: 2026-12-24
+file: Tacheo-1.6.160-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.159/Tacheo-1.6.159-Windows.zip
-size: 20975703
-md5: 218e3c23a26bb805e40551b7775da05b
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.160/Tacheo-1.6.160-Windows.zip
+size: 21289732
+md5: ce5227357ff7b45688e7231cbff6df68
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.39
@@ -17,6 +17,7 @@ cave2: 1.17.39
 sap5xc: 1.17.33
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.160: Auto-built map sheets, a Station Picker for scanned sketches, a guided survey-to-map walkthrough, a book check that says what it missed, and stylus profiles.
 - [Topside] 1.6.159: Build a unit lists each cell one at a time, the survey health report says what was changed in the data, TD firmware can be rolled back, and a starting-up unit isn't called frozen.
 - [Topside] 1.6.158: Drafting Studio: Illustrator functions and pickable sketch images; Build a unit records the battery and Topside keeps each unit's check history; CartoTable busy box and loop lists fixed.
 - [Tacheo] 1.17.39 (TD-1 and TD-2): CrossTalk keeps your own shot on screen with the FS/BS result - the pair page shows your horizontal distance, and the unit that shot first and went back to READY shows its shot again when the other unit's shot comes in. The TD-2 also gets everything since 1.17.33 (CrossTalk range, re-dial at range, Rigging up or shaky, the phone report).
