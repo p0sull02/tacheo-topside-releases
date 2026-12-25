@@ -1,0 +1,8 @@
+# Tacheo firmware builds for the listed test units only - read by the phone app's TEST page (cartotable-app test.html), which opens
+# only on a phone that has one of those units saved. The released app and Topside never read this file. Same lines as firmware.txt.
+
+file: Tacheo_v1.17.77_cave2.zip
+size: 650731
+md5: 59570ef196cc179ef83c88ef0896aedd
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.77_cave2.zip
+date: 2026-12-25
