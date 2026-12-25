@@ -3,7 +3,7 @@
 # A test build is offered only when it is newer than the released one for that build. Same lines as firmware.txt; remove a block
 # (or the whole list) once the build is released or dropped.
 
-file: Tacheo_v1.17.57_cave2.zip
-size: 627543
-md5: 699378a16f9169c791f47031b12a96f6
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.57_cave2.zip
+file: Tacheo_v1.17.58_cave2.zip
+size: 628438
+md5: 5f3092d78d27ed6275d30dd8cf6ea957
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.58_cave2.zip
