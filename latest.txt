@@ -14,9 +14,10 @@ sap6: 1.17.33
 cave: 1.17.39
 cavec: 1.17.39
 cave2: 1.17.52
-sap5xc: 1.17.33
+sap5xc: 1.17.80
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.80 (SAP5 with the colour screen): brought up to the current TD-2 firmware on one button, with guided calibration, storage that survives a power cut, each shot read back after saving, and many fixes. TESTED IN THE SIMULATOR ONLY, not yet on a unit. After updating, check your settings and calibration and shoot a foresight and backsight before surveying. To go back to 1.17.33 you need Tacheo on a computer and a USB cable: Updates and Upgrades, click 1.17.33 in Version history, then Install an older version. If 1.17.33 is not listed, download Tacheo_v1.17.33_sap5xc.zip from github.com/p0sull02/tacheo-topside-releases (firmware folder) into the firmware folder beside Tacheo and restart it.
 - [Topside] 1.6.164: Drafting Studio gets Fill, Snip and Leads tools, level passages and wall joining; easier phone connection and two new data checks.
 - [Topside] 1.6.163: A big CartoTable update (new way of closing loops, typing-slip tests, Compare programs, notebook checks), much better old-map import and drawing tools, and phone app reliability fixes.
 - [Topside] 1.6.162: Six CartoTable pages are easier to read, the 3-D ground shows your Terrain layers with an opacity slider, and the phone's Devices page lists units nearby.

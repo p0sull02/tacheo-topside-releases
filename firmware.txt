@@ -19,10 +19,10 @@ size: 612334
 md5: 732d9e35147253e95108c78a50cd8b1c
 url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.52_cave2.zip
 
-file: Tacheo_v1.17.33_sap5xc.zip
-size: 632627
-md5: 97a902d43edf6450afd3d60e180be6f6
-url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.33_sap5xc.zip
+file: Tacheo_v1.17.80_sap5xc.zip
+size: 677163
+md5: abdbdd3ba225a04229c6ba9e0debc4e8
+url: https://raw.githubusercontent.com/p0sull02/tacheo-topside-releases/main/firmware/Tacheo_v1.17.80_sap5xc.zip
 
 file: Tacheo_v1.17.33_sap6.zip
 size: 462943
