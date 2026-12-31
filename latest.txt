@@ -2,13 +2,13 @@
 # a newer Topside is out. Keep the name and the "key: value" lines as they are. url: the zip on this repository's Releases page.
 # tacheo / sap6 / sap5 / cave / cavec / sap5xc: the unit firmware inside that Topside. Notes may start with a tag:
 # [Topside] [Tacheo] [SAP6] [SAP5] (untagged = Topside). From 1.6.113 the program shows [Topside] as TACHEO and [Tacheo] (unit firmware) as TD.
-version: 1.6.170
+version: 1.6.171
 date: 2026-12-31
-file: Tacheo-1.6.170-Windows.zip
+file: Tacheo-1.6.171-Windows.zip
 id: github
-url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.170/Tacheo-1.6.170-Windows.zip
-size: 23067672
-md5: 97a09b991f060a59f70554bc75556308
+url: https://github.com/p0sull02/tacheo-topside-releases/releases/download/v1.6.171/Tacheo-1.6.171-Windows.zip
+size: 23073437
+md5: 743b308b43fd0c416b2d781a7b8ddf63
 tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.39
@@ -17,6 +17,7 @@ cave2: 1.17.92
 sap5xc: 1.17.80
 sap5: 2.2.16
 notes:
+- [Topside] 1.6.171: Repairs a TD-2 that keeps restarting: plug it into Windows Topside and answer Yes.
 - [Tacheo] 1.17.92 (TD-2): fixes a crash at switch-on that could leave a unit restarting over and over, mostly after pairing with a phone. Calibrations and settings are kept. Also: a clearer calibration with an optional first-time guide; CrossTalk rejoins faster and shows vertical distance (update both units); a quick double tap takes an LRUD and nothing is on a long press; backsights recognized after a splay or restart; cross sections are saved from a MENU list; Iron Invaders is a first-person game that can refine your last Normal calibration.
 - [Topside] 1.6.170: Mac unit update fix, smoother Drafting Studio lines, water joining, sketch check and drawing safeguards.
 - [Topside] 1.6.169: Better rocks, leads and cross sections in Drafting Studio, a 3-D view, and a much easier Loops page.
