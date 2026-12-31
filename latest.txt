@@ -13,10 +13,11 @@ tacheo: 1.16.73
 sap6: 1.17.33
 cave: 1.17.39
 cavec: 1.17.39
-cave2: 1.17.52
+cave2: 1.17.92
 sap5xc: 1.17.80
 sap5: 2.2.16
 notes:
+- [Tacheo] 1.17.92 (TD-2): fixes a crash at switch-on that could leave a unit restarting over and over, mostly after pairing with a phone. Calibrations and settings are kept. Also: a clearer calibration with an optional first-time guide; CrossTalk rejoins faster and shows vertical distance (update both units); a quick double tap takes an LRUD and nothing is on a long press; backsights recognized after a splay or restart; cross sections are saved from a MENU list; Iron Invaders is a first-person game that can refine your last Normal calibration.
 - [Topside] 1.6.170: Mac unit update fix, smoother Drafting Studio lines, water joining, sketch check and drawing safeguards.
 - [Topside] 1.6.169: Better rocks, leads and cross sections in Drafting Studio, a 3-D view, and a much easier Loops page.
 - [Topside] 1.6.168: A new Loops & traverses page in CartoTable that shows where the survey misses and which reading is most likely wrong.
